@@ -14,7 +14,7 @@ function App() {
     "Danish",
     "Chinese",
     "German",
-  ];
+  ]
 
   const handleTranslateText = async () => {
     if (!inputText.trim()) {
